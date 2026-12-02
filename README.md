@@ -97,5 +97,5 @@ I'm always open to interesting projects, technical discussions, and opportunitie
 
 **Feel free to explore my repositories and connect!** 🚀
 
-If you would like to learn more about my professional career, please feel free to check out [my LinkedIn profile](www.linkedin.com/in/tobias-pflug-282a8b318).
+If you would like to learn more about my professional career, please feel free to check out [my LinkedIn profile](https://www.linkedin.com/in/tobias-pflug).
 

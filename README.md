@@ -55,6 +55,7 @@ I'm always looking to expand my knowledge, explore new technologies, and build p
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&color=000000"/>
 </p>
 
 ### Software Quality & Testing
